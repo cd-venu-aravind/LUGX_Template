@@ -1,0 +1,34 @@
+header{
+    border-bottom-left-radius: 200px ;
+    border-bottom-right-radius: 200px;
+}
+
+.search-div{
+    width: 100%;
+}
+
+.search-div > input{
+    height: 58px;
+}
+
+.search-div > button{
+    width: 200px;
+}
+
+.feat-card{
+   width: 15%;
+}
+
+.trending-games{
+    margin-top: 250px !important;
+}
+
+.trending-card {
+    background-color: rgb(232, 231, 231);
+}
+
+.our-shop, .news-letter , .game-image{
+    width: 30%; 
+    background-color:rgb(243, 243, 243) ;
+}
+
